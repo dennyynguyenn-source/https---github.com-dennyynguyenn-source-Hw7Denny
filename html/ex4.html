@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Exercise 4 - FormData Key/Value Pairs</title>
+   <link rel="stylesheet" href="../css/style.css">
+   <script src="../js/ex4.js" defer></script>
+</head>
+<body>
+   <h2>FormData Key/Value Pair Values</h2>
+
+   <form id="infoForm">
+      <div>
+         <label for="fullName">Full Name:</label>
+         <input type="text" id="fullName" name="fullName" required>
+      </div>
+
+      <div>
+         <label for="email">Email:</label>
+         <input type="email" id="email" name="email" required>
+      </div>
+
+      <div>
+         <label for="major">Major:</label>
+         <input type="text" id="major" name="major" required>
+      </div>
+
+      <div>
+         <label for="year">Year in School:</label>
+         <select id="year" name="year">
+            <option value="Freshman">Freshman</option>
+            <option value="Sophomore">Sophomore</option>
+            <option value="Junior">Junior</option>
+            <option value="Senior">Senior</option>
+         </select>
+      </div>
+
+      <div>
+         <label for="favoriteLanguage">Favorite Language:</label>
+         <select id="favoriteLanguage" name="favoriteLanguage">
+            <option value="JavaScript">JavaScript</option>
+            <option value="Python">Python</option>
+            <option value="Java">Java</option>
+            <option value="C++">C++</option>
+         </select>
+      </div>
+
+      <button type="submit">Submit</button>
+   </form>
+
+   <table id="formTable">
+      <tr>
+         <th>Key</th>
+         <th>Value</th>
+      </tr>
+   </table>
+
+   <p><a href="../index.html">Back to Home</a></p>
+</body>
+</html>
